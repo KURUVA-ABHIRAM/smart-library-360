@@ -1,0 +1,28 @@
+# Smart Library 360 - Python packages (all free and open-source)
+# Install with:  pip install -r requirements.txt
+
+# --- Web framework ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9      # lets FastAPI read form data and file uploads
+
+# --- Database ---
+sqlalchemy>=2.0              # talks to SQLite using Python classes
+
+# --- Data checking and settings ---
+pydantic>=2.6                # checks the data coming in and going out
+python-dotenv>=1.0           # reads secrets from the .env file
+
+# --- Security ---
+bcrypt>=4.1                  # safe password hashing (no plain-text passwords)
+PyJWT>=2.8                   # login tokens
+
+# --- Analytics, charts and QR codes ---
+pandas>=2.1
+matplotlib>=3.8
+qrcode[pil]>=7.4
+pillow>=10.0
+
+# --- Testing ---
+pytest>=8.0
+httpx>=0.27                  # FastAPI's TestClient needs this

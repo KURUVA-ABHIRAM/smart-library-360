@@ -1,0 +1,14 @@
+# Secrets and local data - never commit these
+.env
+*.db
+*.sqlite3
+
+# Python junk
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Generated files
+backend/generated/
